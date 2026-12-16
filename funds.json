@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T03:05:00.278Z",
+  "updatedAt": "2026-12-16T05:09:31.328Z",
   "timezone": "Europe/Istanbul",
   "source": "TEFAS",
   "dataNote": "Son açıklanan TEFAS fon fiyatlarıdır; anlık fiyat değildir.",
@@ -7,7 +7,7 @@
     "TP2": {
       "code": "TP2",
       "name": "TERA PORTFÖY PARA PİYASASI (TL) FONU",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "price": 0,
       "previousPrice": 0,
       "dailyChange": null
@@ -15,7 +15,7 @@
     "TLY": {
       "code": "TLY",
       "name": "TERA PORTFÖY BİRİNCİ SERBEST FON",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "price": 0,
       "previousPrice": 0,
       "dailyChange": null
@@ -23,7 +23,7 @@
     "THF": {
       "code": "THF",
       "name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "price": 0,
       "previousPrice": 0,
       "dailyChange": null
@@ -31,15 +31,15 @@
     "DFI": {
       "code": "DFI",
       "name": "ATLAS PORTFÖY SERBEST FON",
-      "date": "2026-12-15",
-      "price": 0.279297,
-      "previousPrice": 0.262552,
-      "dailyChange": 6.3778
+      "date": "2026-12-16",
+      "price": 0.276798,
+      "previousPrice": 0.279297,
+      "dailyChange": -0.8947
     },
     "PBR": {
       "code": "PBR",
       "name": "PUSULA PORTFÖY BİRİNCİ DEĞİŞKEN FON",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "price": 0,
       "previousPrice": 0,
       "dailyChange": null
